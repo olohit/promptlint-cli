@@ -1,0 +1,10 @@
+[project]
+name = "promptlint-cli"
+version = "0.1.0"
+description = "Lint Markdown prompt files for structural problems."
+authors = [{ name = "Evan Reed" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+promptlint = "promptlint.cli:main"
