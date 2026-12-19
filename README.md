@@ -55,7 +55,7 @@ Text output is line-oriented and easy to pipe into an editor quickfix list:
 prompts/plan.md:4: long-line: line has 131 characters; limit is 120
 ```
 
-JSON mode returns an array of file objects. Each object reports the path, line count, token count, and a list of issue records with line, code, and message fields.
+JSON mode returns an array of file objects. Each object reports the path, line count, token count, and a list of issue records with line, code, and message fields. Both text and JSON output use the same exit codes.
 
 ## Store
 
